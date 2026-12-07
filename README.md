@@ -1,6 +1,6 @@
 # Payment and deposit reconciliation
 
-Practice project with made-up data, made with an AI assistant as a learning exercise. A home-services company takes card payments on its invoices. The card processor sends one payout a day after taking its fee. The bookkeeper calls support: "The money in the bank doesn't match my invoices." This workbook finds where the difference comes from.
+Practice project with made-up data, built as a learning exercise. A home-services company takes card payments on its invoices. The card processor sends one payout a day after taking its fee. The bookkeeper calls support: "The money in the bank doesn't match my invoices." This workbook finds where the difference comes from.
 
 ## What's in the workbook
 
